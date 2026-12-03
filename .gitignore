@@ -40,9 +40,6 @@ local.properties
 node_modules/
 npm-debug.log
 yarn-error.log
-.env
-.env.local
-.env.production
 .env.*.local
 
 # Expo
@@ -62,7 +59,6 @@ web-build/
 *_final*
 
 # IDE
-.vscode/
 *.swp
 *.swo
 *~
@@ -108,3 +104,4 @@ web-build/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
